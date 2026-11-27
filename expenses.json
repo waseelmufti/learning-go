@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1795719358",
+    "description": "hello",
+    "amount": 200,
+    "date": "2026-11-26",
+    "category": "expense"
+  },
+  {
+    "id": "1795721645",
+    "description": "hello",
+    "amount": 250,
+    "date": "2026-11-26",
+    "category": "travel"
+  }
+]
